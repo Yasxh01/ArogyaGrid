@@ -6,9 +6,10 @@
 [![Mobile Ready](https://img.shields.io/badge/Mobile-Ready%20%26%20Touch%20Optimized-success.svg)](frontend/)
 [![Privacy: DPDP Act 2023](https://img.shields.io/badge/Privacy-100%25%20DPDP%20Compliant-blue.svg)](specs/)
 [![Offline First](https://img.shields.io/badge/Offline-IndexedDB%20Sync-teal.svg)](frontend/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yasxh01/ArogyaGrid/blob/main/notebooks/ArogyaGrid_Model_Training.ipynb)
 
 🌐 **Live Web Application**: [https://arogya-grid.vercel.app/](https://arogya-grid.vercel.app/)  
-📖 **Quick Links**: [Live Demo](https://arogya-grid.vercel.app/) • [1-Click Test Accounts](#-try-it-live--demo-accounts) • [How It Works](#-what-arogyagrid-does) • [Architecture](#-system-architecture) • [Docker Quickstart](#-quick-start-with-docker)
+📖 **Quick Links**: [Live Demo](https://arogya-grid.vercel.app/) • [1-Click Test Accounts](#-try-it-live--demo-accounts) • [Google Colab Notebook](https://colab.research.google.com/github/Yasxh01/ArogyaGrid/blob/main/notebooks/ArogyaGrid_Model_Training.ipynb) • [How It Works](#-what-arogyagrid-does) • [Architecture](#-system-architecture) • [Docker Quickstart](#-quick-start-with-docker)
 
 ---
 
